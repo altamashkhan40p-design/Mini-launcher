@@ -49,7 +49,7 @@ fun LauncherScreen(vm: LauncherViewModel = viewModel()) {
             VersionFilter.values().forEach { f ->
                 FilterChip(
                     selected = vm.filter == f,
-                    onClick = { vm.setFilter(f) },
+                    onClick = { vm.setVersionFilter(f) },
                     label = { Text(f.label) },
                 )
             }

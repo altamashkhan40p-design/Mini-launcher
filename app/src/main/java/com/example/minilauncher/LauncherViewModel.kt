@@ -47,7 +47,7 @@ class LauncherViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun setFilter(f: VersionFilter) { filter = f }
+    fun setVersionFilter(f: VersionFilter) { filter = f }
     fun select(v: McVersion) { selected = v }
 
     private fun jarFor(v: McVersion) = File(gameDir, "versions/${v.id}/${v.id}.jar")
